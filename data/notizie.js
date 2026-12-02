@@ -12,9 +12,9 @@
 */
 window.NOTIZIE = [
   {
-    "nomeNotizia": "Black Friday",
-    "descrizione": "Il Black Friday arriva da Officina del Make-up! Guarda il video e passa a trovarci in negozio.",
-    "file": "black-friday.mp4",
+    "nomeNotizia": "Per Natale siamo pronti… pronti a tutto!",
+    "descrizione": "Dall'8 al 24 dicembre compreso siamo sempre aperti.\n\nTi aspettiamo in negozio, in Via Roma 16/A a Bulciago, per scegliere insieme i tuoi regali di Natale.",
+    "file": "natale.mp4",
     "tipo": "video"
   }
 ];
